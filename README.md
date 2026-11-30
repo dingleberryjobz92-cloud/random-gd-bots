@@ -1,2 +1,3 @@
 # random-gd-bots
-i use eclipse
+I use eclipse
+I try to make these bots look realistic
